@@ -3,8 +3,8 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 
-const DEMO_EMAIL = 'demo@paimana.gov.in'
-const DEMO_PASSWORD = 'Paimana@2024'
+const DEMO_EMAIL = 'demo@paimana.charan.gov'
+const DEMO_PASSWORD = 'Paimana@2026'
 
 export default function LoginPage() {
   const { login } = useAuth()
@@ -98,7 +98,7 @@ export default function LoginPage() {
             </div>
 
             {/* Demo banner */}
-            {/* /* { <div className="mb-5 bg-blue-600/10 border border-blue-500/30 rounded-lg px-4 py-3">
+ */            <div className="mb-5 bg-blue-600/10 border border-blue-500/30 rounded-lg px-4 py-3">
               <div className="text-blue-300 text-xs font-semibold uppercase tracking-wide mb-1.5">?? Demo Access</div>
               <div className="text-slate-300 text-xs space-y-0.5">
                 <div>Email: <span className="text-blue-300 font-mono">{DEMO_EMAIL}</span></div>
@@ -109,7 +109,7 @@ export default function LoginPage() {
                 className="mt-2.5 text-xs text-blue-400 hover:text-blue-300 underline">
                 Auto-fill credentials
               </button>
-            </div> } */ */}
+            </div>
 
             <form onSubmit={handleSubmit} className="space-y-5" noValidate>
               <div>

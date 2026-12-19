@@ -98,12 +98,12 @@ export default function LoginPage() {
             </div>
 
             {/* Demo banner */}
-            <div className="mb-5 bg-blue-600/10 border border-blue-500/30 rounded-lg px-4 py-3">
+            {/* <div className="mb-5 bg-blue-600/10 border border-blue-500/30 rounded-lg px-4 py-3">
               <div className="text-blue-300 text-xs font-semibold uppercase tracking-wide mb-1.5">?? Demo Access</div>
               <div className="text-slate-300 text-xs space-y-0.5">
                 <div>Email: <span className="text-blue-300 font-mono">{DEMO_EMAIL}</span></div>
                 <div>Password: <span className="text-blue-300 font-mono">{DEMO_PASSWORD}</span></div>
-              </div> 
+              </div>  */}
               <button type="button"
                 onClick={() => { setEmail(DEMO_EMAIL); setPassword(DEMO_PASSWORD); setError(null) }}
                 className="mt-2.5 text-xs text-blue-400 hover:text-blue-300 underline">
